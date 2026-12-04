@@ -1,0 +1,8 @@
+{
+  "name": "RIGHT PATH AI 2.0",
+  "description": "AI-powered Indian Student Career Operating System helping students move from career confusion to readiness one verified step at a time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
